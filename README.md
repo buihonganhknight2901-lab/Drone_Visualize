@@ -2,4 +2,4 @@
 
 Phim drone 3D kể một câu chuyện nhỏ. Xem rõ nhất khi xoay ngang màn hình.
 
-Muốn dùng nhạc riêng: đặt file `nhac.mp3` mà bạn có quyền sử dụng cạnh `index.html`, hoặc bấm "Chọn nhạc" trong trang.
+Nhạc: phát từ video trên kênh meChill Music bằng trình phát nhúng của YouTube. Muốn dùng nhạc riêng thì bấm "Chọn nhạc" trong trang.
