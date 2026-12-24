@@ -4,7 +4,4 @@
 
 ## Nhạc
 
-Luân Khúc Tình Yêu (Canon in Love), bản Nam Ca Sĩ Giấu Mặt cover, lời Tịch Dương.
-Phát bằng trình phát nhúng của YouTube từ video trên kênh meChill Music: https://www.youtube.com/watch?v=Z12Iwn1HDjI
-
-Cảm ơn tác giả, ca sĩ và meChill Music.
+Canon cung Rê của Pachelbel (giai điệu thuộc phạm vi công cộng), bản hoà âm tổng hợp riêng cho trang này: `canon.mp3`.
