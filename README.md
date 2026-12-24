@@ -1,5 +1,3 @@
-# Một giấc mơ có em
+# Drone_Visualize
 
-Phim drone 3D kể một câu chuyện nhỏ. Xem rõ nhất khi xoay ngang màn hình.
-
-Nhạc: phát từ video trên kênh Tịch Dương (bản karaoke) bằng trình phát nhúng của YouTube. Muốn dùng nhạc riêng thì bấm "Chọn nhạc" trong trang.
+Đoạn code ghi lại 1 lời tỏ tình nhỏ của tôi.
